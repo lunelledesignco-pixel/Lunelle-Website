@@ -40,6 +40,13 @@
   summary { font-weight: 600; cursor: pointer; }
   dialog { background: var(--cream); border: 1px solid var(--lilac); border-radius: 18px; padding: 30px; color: var(--plum); max-width: min(420px, 90vw); }
   dialog::backdrop { background: #51416b80; }
+  .profile { margin: 18px 0; padding: 16px 18px; background: var(--lav); border-radius: 14px; }
+  .profile h3 { margin: 0 0 10px; font-size: 1.15rem; }
+  .profile dl { display: flex; flex-direction: column; gap: 8px; margin: 0; }
+  .profile dl > div { display: flex; flex-wrap: wrap; gap: 4px 8px; line-height: 1.5; }
+  .profile dt { font-weight: 700; }
+  .profile dt::after { content: ':'; }
+  .profile dd { margin: 0; }
   button, .pill { border: 1px solid #51416b44; border-radius: 40px; background: transparent; padding: 9px 16px; white-space: nowrap; }
 }
 

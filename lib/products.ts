@@ -18,7 +18,10 @@ export type Character = {
   imageAlt: Localized
   width: number
   height: number
+  profile?: { label: Localized; value: Localized }[]
 }
+
+export const profileHeading: Localized = { en: 'Get to know me ♡', fr: 'Apprends à me connaître ♡' }
 
 export const products: Product[] = [
   { id: 0, name: { en: 'Rabbit', fr: 'Lapin' }, price: 2499, img: '/assets/rabbit.webp' },
@@ -42,6 +45,23 @@ export const characters: Character[] = [
     imageAlt: { en: 'Rabbit concept', fr: 'Illustration du lapin Lunelle' },
     width: 208,
     height: 250,
+    profile: [
+      {
+        label: { en: 'Personality', fr: 'Personnalité' },
+        value: { en: 'Sweet, shy & thoughtful', fr: 'Douce, timide et attentionnée' },
+      },
+      { label: { en: 'Favourite colour', fr: 'Couleur préférée' }, value: { en: 'Pink', fr: 'Rose' } },
+      { label: { en: 'Favourite food', fr: 'Plat préféré' }, value: { en: 'French fries', fr: 'Les frites' } },
+      { label: { en: 'Hobby', fr: 'Passe-temps' }, value: { en: 'Playing video games', fr: 'Jouer aux jeux vidéo' } },
+      {
+        label: { en: 'Quirk', fr: 'Petite manie' },
+        value: { en: 'Always says “one more game”', fr: 'Dit toujours « encore une partie »' },
+      },
+      {
+        label: { en: 'Dream', fr: 'Rêve' },
+        value: { en: 'To collect cute mechanical keyboards', fr: 'Collectionner de jolis claviers mécaniques' },
+      },
+    ],
   },
   {
     productId: 1,
