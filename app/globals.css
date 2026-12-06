@@ -123,6 +123,7 @@
   .card button, .bundle button, .finder button { transition: transform 0.15s ease, background-color 0.2s ease; }
   .card button:hover, .bundle button:hover, .finder button:hover { transform: translateY(-2px); }
   .card button:active, .bundle button:active, .finder button:active { transform: scale(0.96); }
+  .add.is-added { background: var(--lav); border-color: var(--lilac); animation: pop 0.25s ease; }
 
   .bundle-faces { display: flex; justify-content: center; margin-bottom: 8px; }
   .bundle-faces img { width: 64px; height: 64px; object-fit: contain; background: var(--cream); border: 3px solid var(--cream); border-radius: 50%; margin: 0 -8px; transition: transform 0.25s ease; }

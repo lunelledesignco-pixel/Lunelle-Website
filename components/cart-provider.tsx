@@ -19,6 +19,7 @@ type CartContextValue = {
   change: (id: number, delta: number) => void
   remove: (id: number) => void
   clear: () => void
+  add: (id: number) => void
   addAndOpen: (id: number) => void
   openCart: () => void
   openCharacter: (index: number) => void
@@ -85,6 +86,8 @@ export function CartProvider({ lang, children }: { lang: Lang; children: React.R
     if (!cartRef.current?.open) cartRef.current?.showModal()
   }, [])
 
+  const add = useCallback((id: number) => change(id, 1), [change])
+
   const addAndOpen = useCallback(
     (id: number) => {
       change(id, 1)
@@ -108,11 +111,12 @@ export function CartProvider({ lang, children }: { lang: Lang; children: React.R
       change,
       remove,
       clear,
+      add,
       addAndOpen,
       openCart,
       openCharacter,
     }
-  }, [lang, bag, change, remove, clear, addAndOpen, openCart, openCharacter])
+  }, [lang, bag, change, remove, clear, add, addAndOpen, openCart, openCharacter])
 
   return (
     <CartContext.Provider value={value}>

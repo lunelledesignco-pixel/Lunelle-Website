@@ -1,5 +1,6 @@
 'use client'
 
+import { useEffect, useRef, useState } from 'react'
 import { content } from '@/lib/content'
 import { useCart } from './cart-provider'
 
@@ -17,10 +18,27 @@ export function BagButton() {
 }
 
 export function AddToBagButton({ productId, children }: { productId: number; children: React.ReactNode }) {
-  const { addAndOpen } = useCart()
+  const { lang, add } = useCart()
+  const [added, setAdded] = useState(false)
+  const timer = useRef<ReturnType<typeof setTimeout>>(undefined)
+
+  useEffect(() => () => clearTimeout(timer.current), [])
+
+  function handleClick() {
+    add(productId)
+    setAdded(true)
+    clearTimeout(timer.current)
+    timer.current = setTimeout(() => setAdded(false), 1400)
+  }
+
   return (
-    <button type="button" className="add" onClick={() => addAndOpen(productId)}>
-      {children}
+    <button
+      type="button"
+      className={added ? 'add is-added' : 'add'}
+      onClick={handleClick}
+      aria-live="polite"
+    >
+      {added ? (lang === 'fr' ? 'Ajouté !' : 'Added!') : children}
     </button>
   )
 }
