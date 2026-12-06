@@ -24,7 +24,7 @@ export type Character = {
 export const profileHeading: Localized = { en: 'Get to know me ♡', fr: 'Apprends à me connaître ♡' }
 
 export const products: Product[] = [
-  { id: 0, name: { en: 'Rabbit', fr: 'Lapin' }, price: 2499, img: '/assets/rabbit.webp' },
+  { id: 0, name: { en: 'Lulu', fr: 'Lulu' }, price: 2499, img: '/assets/rabbit.webp' },
   { id: 1, name: { en: 'Tiger', fr: 'Tigre' }, price: 2499, img: '/assets/tiger.webp' },
   { id: 2, name: { en: 'Pig', fr: 'Cochon' }, price: 2499, img: '/assets/pig.webp' },
   { id: 3, name: { en: 'Dreamkeeper Trio', fr: 'Trio des gardiens' }, price: 6999, img: '/assets/collection.webp' },
@@ -36,13 +36,13 @@ export const DEMO_SHIPPING = 899
 export const characters: Character[] = [
   {
     productId: 0,
-    tag: { en: 'Rabbit · Hope', fr: 'Lapin · Espoir' },
+    tag: { en: 'Lulu · Hope', fr: 'Lulu · Espoir' },
     title: { en: 'The Gentle Dreamer', fr: 'Le rêveur tendre' },
     description: {
       en: 'A gentle little companion who symbolizes hope.',
       fr: 'Un compagnon tendre qui symbolise l’espoir.',
     },
-    imageAlt: { en: 'Rabbit concept', fr: 'Illustration du lapin Lunelle' },
+    imageAlt: { en: 'Lulu the rabbit', fr: 'Lulu, le lapin Lunelle' },
     width: 208,
     height: 250,
     profile: [
