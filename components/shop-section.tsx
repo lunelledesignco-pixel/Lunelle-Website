@@ -2,7 +2,6 @@ import { content, type Lang } from '@/lib/content'
 import { characters, priceLabel, products, TRIO_ID } from '@/lib/products'
 import { AddToBagButton, DiscoverButton } from './cart-buttons'
 import { Reveal } from './reveal'
-import { Tilt } from './tilt'
 
 export function ShopSection({ lang }: { lang: Lang }) {
   const t = content[lang].shop
@@ -20,7 +19,7 @@ export function ShopSection({ lang }: { lang: Lang }) {
           const product = products[c.productId]
           return (
             <Reveal key={product.id} delay={i * 120}>
-              <Tilt as="article" className="card">
+              <article className="card">
                 <div className="card-art">
                   <img
                     alt={c.imageAlt[lang]}
@@ -36,7 +35,7 @@ export function ShopSection({ lang }: { lang: Lang }) {
                 <p className="price">{priceLabel(product.price, lang)}</p>
                 <AddToBagButton productId={product.id}>{t.add}</AddToBagButton>{' '}
                 <DiscoverButton index={i}>{t.discover}</DiscoverButton>
-              </Tilt>
+              </article>
             </Reveal>
           )
         })}

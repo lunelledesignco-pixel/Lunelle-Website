@@ -117,11 +117,11 @@
 
   .card { transition: transform 0.25s ease-out, box-shadow 0.3s ease; }
   .card:hover { box-shadow: 0 24px 50px #51416b22; }
-  .card-art { background: #f5edf7; border-radius: 13px; overflow: hidden; transform: translateZ(30px); }
+  .card-art { background: #f5edf7; border-radius: 13px; overflow: hidden; }
   .card .card-art img { background: transparent; border-radius: 0; transition: transform 0.4s ease; display: block; }
   .card:hover .card-art img { transform: scale(1.06) translateY(-4px); }
   .card button, .bundle button, .finder button { transition: transform 0.15s ease, background-color 0.2s ease; }
-  .card button:hover, .bundle button:hover, .finder button:hover { transform: translateY(-2px); }
+  .card button:hover, .bundle button:hover, .finder button:hover { filter: brightness(0.97); }
   .card button:active, .bundle button:active, .finder button:active { transform: scale(0.96); }
   .add.is-added { background: var(--lav); border-color: var(--lilac); animation: pop 0.25s ease; }
 
