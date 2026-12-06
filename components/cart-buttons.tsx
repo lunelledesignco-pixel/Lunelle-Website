@@ -7,7 +7,11 @@ export function BagButton() {
   const { lang, count, openCart } = useCart()
   return (
     <button type="button" id="bag" aria-live="polite" onClick={openCart}>
-      {content[lang].bag} ({count})
+      {content[lang].bag} (
+      <span className="bag-count" key={count}>
+        {count}
+      </span>
+      )
     </button>
   )
 }
