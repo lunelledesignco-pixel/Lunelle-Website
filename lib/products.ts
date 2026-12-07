@@ -25,7 +25,7 @@ export const profileHeading: Localized = { en: 'Get to know me ♡', fr: 'Appren
 
 export const products: Product[] = [
   { id: 0, name: { en: 'Lulu', fr: 'Lulu' }, price: 2499, img: '/assets/rabbit.webp' },
-  { id: 1, name: { en: 'Tiger', fr: 'Tigre' }, price: 2499, img: '/assets/tiger.webp' },
+  { id: 1, name: { en: 'Kiki', fr: 'Kiki' }, price: 2499, img: '/assets/tiger.webp' },
   { id: 2, name: { en: 'Pig', fr: 'Cochon' }, price: 2499, img: '/assets/pig.webp' },
   { id: 3, name: { en: 'Dreamkeeper Trio', fr: 'Trio des gardiens' }, price: 6999, img: '/assets/collection.webp' },
 ]
@@ -65,15 +65,44 @@ export const characters: Character[] = [
   },
   {
     productId: 1,
-    tag: { en: 'Tiger · Courage', fr: 'Tigre · Courage' },
+    tag: { en: 'Kiki · Courage', fr: 'Kiki · Courage' },
     title: { en: 'The Curious Explorer', fr: 'L’explorateur curieux' },
     description: {
       en: 'A brave companion who symbolizes courage.',
       fr: 'Un compagnon brave qui symbolise le courage.',
     },
-    imageAlt: { en: 'Tiger concept', fr: 'Illustration du tigre Lunelle' },
+    imageAlt: { en: 'Kiki the tiger', fr: 'Kiki, le tigre Lunelle' },
     width: 210,
     height: 250,
+    profile: [
+      {
+        label: { en: 'Personality', fr: 'Personnalité' },
+        value: { en: 'Wild, independent & determined', fr: 'Sauvage, indépendante et déterminée' },
+      },
+      {
+        label: { en: 'Favourite colours', fr: 'Couleurs préférées' },
+        value: { en: 'Purple & red', fr: 'Violet et rouge' },
+      },
+      { label: { en: 'Favourite food', fr: 'Plat préféré' }, value: { en: 'To be decided', fr: 'À déterminer' } },
+      {
+        label: { en: 'Hobby', fr: 'Passe-temps' },
+        value: { en: 'Watching dramas on her phone', fr: 'Regarder des séries sur son téléphone' },
+      },
+      {
+        label: { en: 'Quirk', fr: 'Petite manie' },
+        value: {
+          en: 'Says “just one more episode” and suddenly it’s 3 a.m.',
+          fr: 'Dit « juste un dernier épisode » et soudain il est 3 h du matin',
+        },
+      },
+      {
+        label: { en: 'Dream', fr: 'Rêve' },
+        value: {
+          en: 'To have a magical stomach with endless room for food',
+          fr: 'Avoir un ventre magique avec une place infinie pour la nourriture',
+        },
+      },
+    ],
   },
   {
     productId: 2,
