@@ -16,13 +16,13 @@ const seo = {
   },
 } as const
 
-// Pages stay noindex until the approved launch (see README).
+// Allow search engine indexing during pre-launch.
 export function buildMetadata(lang: Lang): Metadata {
   const s = seo[lang]
   return {
     title: s.title,
     description: s.description,
-    robots: { index: false, follow: false },
+    robots: { index: true, follow: true },
     icons: { icon: { url: '/favicon.svg', type: 'image/svg+xml' } },
     openGraph: {
       title: s.title,
